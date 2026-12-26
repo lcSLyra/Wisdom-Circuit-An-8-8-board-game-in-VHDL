@@ -107,7 +107,7 @@ Reset seeds the Disciple’s [linear feedback shift register](proj/lfsr.vhd) wit
 
 The original setup used **Quartus Prime Lite 18.1**, **ModelSim Intel FPGA Edition 2021.1** and **VHDL-93**, targeting a Cyclone V `5CGXFC7C7F23C8`. The RAM wrapper requires the Intel `altera_mf` simulation library.
 
-1. Open [wisdom_circuit.qpf](final.qpf) in Quartus and configure the ModelSim executable directory under **Tools → Options → EDA Tool Options**.
+1. Open [wisdom_circuit.qpf](Final.qpf) in Quartus and configure the ModelSim executable directory under **Tools → Options → EDA Tool Options**.
 2. Run **Processing → Start → Start Analysis & Elaboration**. The design top level is `wisdom_circuit`.
 3. Select **Tools → Run Simulation Tool → RTL Simulation**. The [project settings](wisdom_circuit.qsf) select `tb_wisdom` and load [run_sim.txt](tb/run_sim.txt), which adds the signals and runs for 600 µs.
 4. Inspect the Wave window and compare the generated `wisdom_log.txt` in the simulator working directory with the [recorded board maps](simulation/modelsim/wisdom_log.txt). To try different timings or speeds, edit the `checkWC` calls in [stimuli_wisdom.vhd](tb/stimuli_wisdom.vhd).
