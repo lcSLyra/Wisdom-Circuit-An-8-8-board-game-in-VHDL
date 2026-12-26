@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="394" viewBox="0 0 1080 394" role="img" aria-labelledby="title desc">
+<title id="title">Case C · From two board positions to a single duo</title>
+<desc id="desc">Four memory snapshots from round five. The Guru and the Disciple begin at addresses 3 and 61, advance to 4 and 13, meet at address 5, and move right together to address 7.</desc>
+<rect width="1080" height="394" rx="16" fill="#101d2e"/>
+<path d="M30 63H1050" stroke="#394b60"/>
+<text x="32" y="40" fill="#c0a6ff" font-size="18" font-weight="700" text-anchor="start" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="1">CASE C</text>
+<text x="128" y="40" fill="#f0f6ff" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Meeting on the top row</text>
+<g transform="translate(706 33) scale(0.94)">
+<path d="M-5 -7 L4 0 L-5 7" fill="none" stroke="#60e4da" transform="rotate(0)" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="725" y="40" fill="#e2eaf6" font-size="19" font-weight="500" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Guru</text>
+<g transform="translate(810 33) scale(0.94)">
+<path d="M-5 -7 L4 0 L-5 7" fill="none" stroke="#ffbe68" transform="rotate(-90)" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="829" y="40" fill="#e2eaf6" font-size="19" font-weight="500" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Disciple</text>
+<g transform="translate(969 33) scale(0.94)">
+<circle r="7.7" fill="none" stroke="#c0a6ff" stroke-width="4.6"/>
+</g>
+<text x="988" y="40" fill="#e2eaf6" font-size="19" font-weight="500" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Duo</text>
+<text x="34" y="99" fill="#eff6ff" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Start</text>
+<text x="254" y="98" fill="#a8bcd6" font-size="16" font-weight="500" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">01</text>
+<rect x="34" y="119" width="216" height="216" rx="5" fill="#172a41" stroke="#425973" stroke-width="1.5"/>
+<path d="M61 119v216 M34 146h216" fill="none" stroke="#344960"/>
+<path d="M88 119v216 M34 173h216" fill="none" stroke="#344960"/>
+<path d="M115 119v216 M34 200h216" fill="none" stroke="#344960"/>
+<path d="M142 119v216 M34 227h216" fill="none" stroke="#344960"/>
+<path d="M169 119v216 M34 254h216" fill="none" stroke="#344960"/>
+<path d="M196 119v216 M34 281h216" fill="none" stroke="#344960"/>
+<path d="M223 119v216 M34 308h216" fill="none" stroke="#344960"/>
+<rect x="115.5" y="119.5" width="26" height="26" rx="3" fill="#60e4da" fill-opacity=".16" stroke="#60e4da" stroke-width="1.1"/>
+<g transform="translate(128.5 132.5) scale(1)">
+<path d="M-5 -7 L4 0 L-5 7" fill="none" stroke="#60e4da" transform="rotate(0)" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="169.5" y="308.5" width="26" height="26" rx="3" fill="#ffbe68" fill-opacity=".16" stroke="#ffbe68" stroke-width="1.1"/>
+<g transform="translate(182.5 321.5) scale(1)">
+<path d="M-5 -7 L4 0 L-5 7" fill="none" stroke="#ffbe68" transform="rotate(-90)" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="78" y="369" fill="#60e4da" font-size="16" font-weight="600" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">Guru 3</text>
+<text x="186" y="369" fill="#ffbe68" font-size="16" font-weight="600" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">Disciple 61</text>
+<path d="M264 227h20m-7 -7l7 7 -7 7" fill="none" stroke="#a8bcd6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+<text x="298" y="99" fill="#eff6ff" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Approach</text>
+<text x="518" y="98" fill="#a8bcd6" font-size="16" font-weight="500" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">07</text>
+<rect x="298" y="119" width="216" height="216" rx="5" fill="#172a41" stroke="#425973" stroke-width="1.5"/>
+<path d="M325 119v216 M298 146h216" fill="none" stroke="#344960"/>
+<path d="M352 119v216 M298 173h216" fill="none" stroke="#344960"/>
+<path d="M379 119v216 M298 200h216" fill="none" stroke="#344960"/>
+<path d="M406 119v216 M298 227h216" fill="none" stroke="#344960"/>
+<path d="M433 119v216 M298 254h216" fill="none" stroke="#344960"/>
+<path d="M460 119v216 M298 281h216" fill="none" stroke="#344960"/>
+<path d="M487 119v216 M298 308h216" fill="none" stroke="#344960"/>
+<rect x="406.5" y="119.5" width="26" height="26" rx="3" fill="#60e4da" fill-opacity=".16" stroke="#60e4da" stroke-width="1.1"/>
+<g transform="translate(419.5 132.5) scale(1)">
+<path d="M-5 -7 L4 0 L-5 7" fill="none" stroke="#60e4da" transform="rotate(0)" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="433.5" y="146.5" width="26" height="26" rx="3" fill="#ffbe68" fill-opacity=".16" stroke="#ffbe68" stroke-width="1.1"/>
+<g transform="translate(446.5 159.5) scale(1)">
+<path d="M-5 -7 L4 0 L-5 7" fill="none" stroke="#ffbe68" transform="rotate(-90)" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="342" y="369" fill="#60e4da" font-size="16" font-weight="600" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">Guru 4</text>
+<text x="450" y="369" fill="#ffbe68" font-size="16" font-weight="600" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">Disciple 13</text>
+<path d="M528 227h20m-7 -7l7 7 -7 7" fill="none" stroke="#a8bcd6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+<text x="562" y="99" fill="#eff6ff" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Meet</text>
+<text x="782" y="98" fill="#a8bcd6" font-size="16" font-weight="500" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">08</text>
+<rect x="562" y="119" width="216" height="216" rx="5" fill="#172a41" stroke="#425973" stroke-width="1.5"/>
+<path d="M589 119v216 M562 146h216" fill="none" stroke="#344960"/>
+<path d="M616 119v216 M562 173h216" fill="none" stroke="#344960"/>
+<path d="M643 119v216 M562 200h216" fill="none" stroke="#344960"/>
+<path d="M670 119v216 M562 227h216" fill="none" stroke="#344960"/>
+<path d="M697 119v216 M562 254h216" fill="none" stroke="#344960"/>
+<path d="M724 119v216 M562 281h216" fill="none" stroke="#344960"/>
+<path d="M751 119v216 M562 308h216" fill="none" stroke="#344960"/>
+<rect x="697.5" y="119.5" width="26" height="26" rx="3" fill="#c0a6ff" fill-opacity=".16" stroke="#c0a6ff" stroke-width="1.1"/>
+<g transform="translate(710.5 132.5) scale(1)">
+<circle r="7.7" fill="none" stroke="#c0a6ff" stroke-width="4.6"/>
+</g>
+<text x="670" y="369" fill="#c0a6ff" font-size="18" font-weight="600" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">Duo at 5</text>
+<path d="M792 227h20m-7 -7l7 7 -7 7" fill="none" stroke="#a8bcd6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+<text x="826" y="99" fill="#eff6ff" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0">Move together</text>
+<text x="1046" y="98" fill="#a8bcd6" font-size="16" font-weight="500" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">11</text>
+<rect x="826" y="119" width="216" height="216" rx="5" fill="#172a41" stroke="#425973" stroke-width="1.5"/>
+<path d="M853 119v216 M826 146h216" fill="none" stroke="#344960"/>
+<path d="M880 119v216 M826 173h216" fill="none" stroke="#344960"/>
+<path d="M907 119v216 M826 200h216" fill="none" stroke="#344960"/>
+<path d="M934 119v216 M826 227h216" fill="none" stroke="#344960"/>
+<path d="M961 119v216 M826 254h216" fill="none" stroke="#344960"/>
+<path d="M988 119v216 M826 281h216" fill="none" stroke="#344960"/>
+<path d="M1015 119v216 M826 308h216" fill="none" stroke="#344960"/>
+<rect x="1015.5" y="119.5" width="26" height="26" rx="3" fill="#c0a6ff" fill-opacity=".16" stroke="#c0a6ff" stroke-width="1.1"/>
+<g transform="translate(1028.5 132.5) scale(1)">
+<circle r="7.7" fill="none" stroke="#c0a6ff" stroke-width="4.6"/>
+</g>
+<text x="934" y="369" fill="#c0a6ff" font-size="18" font-weight="600" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0">Duo at 7</text>
+</svg>
