@@ -1,0 +1,1820 @@
+m255
+K4
+z2
+!s11e vcom 2021.1 2021.02, Feb  3 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/lucas/Desktop/PICLES/Final/Final/simulation/modelsim
+Eaddress_counter
+Z1 w1749689006
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 39
+R0
+Z5 8C:/Users/lucas/Desktop/PICLES/Final/Final/tb/address_counter.vhd
+Z6 FC:/Users/lucas/Desktop/PICLES/Final/Final/tb/address_counter.vhd
+l0
+L5 1
+VD]kQOoWIXF>7;zg2O3Coa2
+!s100 bQo?PRg@kFSjaDASE^>B@1
+Z7 OV;C;2021.1;73
+31
+Z8 !s110 1749745813
+!i10b 1
+Z9 !s108 1749745813.000000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/tb/address_counter.vhd|
+Z11 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/tb/address_counter.vhd|
+!i113 1
+Z12 o-93 -work work
+Z13 tExplicit 1 CvgOpt 0
+Abehavioral
+R2
+R3
+R4
+DEx4 work 15 address_counter 0 22 D]kQOoWIXF>7;zg2O3Coa2
+!i122 39
+l23
+L20 22
+VIb71>6X3@9QcEXgZ722XA2
+!s100 ?Sb[C[:8oQVDZD=Ka40Vf0
+R7
+31
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ealu
+Z14 w1749689004
+R2
+R3
+R4
+!i122 15
+R0
+Z15 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/alu.vhd
+Z16 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/alu.vhd
+l0
+L24 1
+V<lWz_BQ2T>GG428^bHzT71
+!s100 mh45zo5cJ7]gAQG_mZ<[J1
+R7
+31
+Z17 !s110 1749745804
+!i10b 1
+Z18 !s108 1749745804.000000
+Z19 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/alu.vhd|
+Z20 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/alu.vhd|
+!i113 1
+R12
+R13
+Awith_rca
+R2
+R3
+R4
+DEx4 work 3 alu 0 22 <lWz_BQ2T>GG428^bHzT71
+!i122 15
+l68
+L41 57
+VKPPlf;J[GWRcL^L:CjJM;0
+!s100 :JBN7BiA@@BGJPHEb3ll23
+R7
+31
+R17
+!i10b 1
+R18
+R19
+R20
+!i113 1
+R12
+R13
+Ebase_circuit
+R14
+Z21 DPx4 work 14 wisdom_package 0 22 3Hef<B3nadS1Vf>JOnLD81
+Z22 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+Z23 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+R3
+R4
+!i122 36
+R0
+Z24 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit.vhd
+Z25 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit.vhd
+l0
+L7 1
+VN?][>l1m@<K90Y8z^1i>Y3
+!s100 6f0;eU90S;F<?<9A5TRa;0
+R7
+31
+Z26 !s110 1749745812
+!i10b 1
+Z27 !s108 1749745812.000000
+Z28 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit.vhd|
+Z29 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R22
+R23
+R3
+R4
+DEx4 work 12 base_circuit 0 22 N?][>l1m@<K90Y8z^1i>Y3
+!i122 36
+l88
+L25 119
+V4UaieGHRFF1fSCO5oFZJO0
+!s100 7^?R@1hG8olX2PWEm7jB?3
+R7
+31
+R26
+!i10b 1
+R27
+R28
+R29
+!i113 1
+R12
+R13
+Ebase_circuit_extended
+R14
+R21
+R2
+R3
+R4
+!i122 35
+R0
+Z30 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit_extended.vhd
+Z31 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit_extended.vhd
+l0
+L12 1
+V?hd]DNb<6JC=^=ALZ]QhE2
+!s100 ;jf8fHBaL47?mF7dE:an20
+R7
+31
+R26
+!i10b 1
+Z32 !s108 1749745811.000000
+Z33 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit_extended.vhd|
+Z34 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_circuit_extended.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R2
+R3
+R4
+DEx4 work 21 base_circuit_extended 0 22 ?hd]DNb<6JC=^=ALZ]QhE2
+!i122 35
+l172
+L37 299
+VYLRAZeUM`TmPjMJ_mEF@W2
+!s100 O2A[XJeQ9`d>N4?_lc[@H0
+R7
+31
+R26
+!i10b 1
+R32
+R33
+R34
+!i113 1
+R12
+R13
+Ebase_control
+R14
+R21
+R22
+R23
+R3
+R4
+!i122 34
+R0
+Z35 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_control.vhd
+Z36 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_control.vhd
+l0
+L20 1
+Vi8[7z1OI?GX9`?3]cVOWd2
+!s100 g5[TUcOcJcj093LUOhHP^3
+R7
+31
+Z37 !s110 1749745811
+!i10b 1
+R32
+Z38 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_control.vhd|
+Z39 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_control.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R22
+R23
+R3
+R4
+DEx4 work 12 base_control 0 22 i8[7z1OI?GX9`?3]cVOWd2
+!i122 34
+l129
+L39 192
+V6a0k^[BSN7:P4;XYF?VQ?1
+!s100 QL90XO4C2LQHCV];zA8YA0
+R7
+31
+R37
+!i10b 1
+R32
+R38
+R39
+!i113 1
+R12
+R13
+Ebase_datapath
+R14
+R21
+R3
+R4
+!i122 33
+R0
+Z40 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_datapath.vhd
+Z41 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_datapath.vhd
+l0
+L5 1
+VQA`oJOn]JPR1a1^9XZijm0
+!s100 Q^@Od[V8KJ3m`[863WG@<0
+R7
+31
+R37
+!i10b 1
+R32
+Z42 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_datapath.vhd|
+Z43 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/base_datapath.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 13 base_datapath 0 22 QA`oJOn]JPR1a1^9XZijm0
+!i122 33
+l133
+L24 181
+VDUzLKk0cNHAdYVYA<aKYA3
+!s100 7<L@LIoId>L[PS64<GeGW2
+R7
+31
+R37
+!i10b 1
+R32
+R42
+R43
+!i113 1
+R12
+R13
+Ebutton_handler
+R14
+R21
+R3
+R4
+!i122 32
+R0
+Z44 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/button_handler.vhd
+Z45 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/button_handler.vhd
+l0
+L25 1
+VXaUVaAK`_Gc;5_jfP@NHc2
+!s100 jYD06=3AWzlG^nnmX3:[`3
+R7
+31
+R37
+!i10b 1
+Z46 !s108 1749745810.000000
+Z47 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/button_handler.vhd|
+Z48 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/button_handler.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 14 button_handler 0 22 XaUVaAK`_Gc;5_jfP@NHc2
+!i122 32
+l49
+L38 59
+V]^@ddPeH89FT:7Ya[F:KF3
+!s100 I5Sz<A^;ik^0fUjYUeAW11
+R7
+31
+R37
+!i10b 1
+R46
+R47
+R48
+!i113 1
+R12
+R13
+Eclock_generator
+R1
+R3
+R4
+!i122 38
+R0
+Z49 8C:/Users/lucas/Desktop/PICLES/Final/Final/tb/clock_generator.vhd
+Z50 FC:/Users/lucas/Desktop/PICLES/Final/Final/tb/clock_generator.vhd
+l0
+L4 1
+Vd0No>ID:cWi_7A64in@:E0
+!s100 X^JdaX4Oe>YcKeiJ8`lQI2
+R7
+31
+R8
+!i10b 1
+R9
+Z51 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/tb/clock_generator.vhd|
+Z52 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/tb/clock_generator.vhd|
+!i113 1
+R12
+R13
+Atest
+R3
+R4
+DEx4 work 15 clock_generator 0 22 d0No>ID:cWi_7A64in@:E0
+!i122 38
+l20
+L18 12
+VWkDNoW15ZeF^B_RQI[UYn2
+!s100 ]k`QeK95PKLA35SzZ@bPb3
+R7
+31
+R8
+!i10b 1
+R9
+R51
+R52
+!i113 1
+R12
+R13
+Ecode_gen
+R14
+R21
+R3
+R4
+!i122 31
+R0
+Z53 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/code_gen.vhd
+Z54 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/code_gen.vhd
+l0
+L17 1
+VnA>fDUY97]R8M<GS=VVWN1
+!s100 iTn`iCnCAe`:@kC?<@Hf71
+R7
+31
+Z55 !s110 1749745810
+!i10b 1
+R46
+Z56 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/code_gen.vhd|
+Z57 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/code_gen.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 8 code_gen 0 22 nA>fDUY97]R8M<GS=VVWN1
+!i122 31
+l40
+L26 32
+VgVE8lEmlZ<n:f?7moc1JY0
+!s100 lF503mX8aT?_FEa`L4YmG1
+R7
+31
+R55
+!i10b 1
+R46
+R56
+R57
+!i113 1
+R12
+R13
+Ecoll_ovf
+R14
+R21
+R3
+R4
+!i122 30
+R0
+Z58 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf.vhd
+Z59 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf.vhd
+l0
+L5 1
+V80nXkg9_PEY=_EC]LbT_d0
+!s100 XN3CZBNmS_?j2Dend4ZNj2
+R7
+31
+R55
+!i10b 1
+R46
+Z60 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf.vhd|
+Z61 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 8 coll_ovf 0 22 80nXkg9_PEY=_EC]LbT_d0
+!i122 30
+l27
+L16 23
+VNIG[O=?9CSlWB_K^_b88M1
+!s100 Ve1[zAehPIISgjaBEN6QA3
+R7
+31
+R55
+!i10b 1
+R46
+R60
+R61
+!i113 1
+R12
+R13
+Ecoll_ovf_disc
+R14
+R21
+R3
+R4
+!i122 29
+R0
+Z62 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf_disc.vhd
+Z63 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf_disc.vhd
+l0
+L5 1
+VJh;=1eKm`]?[E91F57PdX2
+!s100 Yc=ZzXQ4bFE=m?ecn0Ohg0
+R7
+31
+Z64 !s110 1749745809
+!i10b 1
+Z65 !s108 1749745809.000000
+Z66 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf_disc.vhd|
+Z67 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/coll_ovf_disc.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 13 coll_ovf_disc 0 22 Jh;=1eKm`]?[E91F57PdX2
+!i122 29
+l21
+L16 12
+VFkb;e]QOeZCj?;NIKcINC3
+!s100 IZO5G]ec70cfoOjjUi9PU0
+R7
+31
+R64
+!i10b 1
+R65
+R66
+R67
+!i113 1
+R12
+R13
+Ecounter_trigger
+R14
+R2
+R3
+R4
+!i122 14
+R0
+Z68 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/counter_trigger.vhd
+Z69 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/counter_trigger.vhd
+l0
+Z70 L18 1
+VCgi3lo1fGMj`6075WV0_m3
+!s100 99VhbmoW`L3LP;d=8JE0`2
+R7
+31
+Z71 !s110 1749745803
+!i10b 1
+Z72 !s108 1749745803.000000
+Z73 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/counter_trigger.vhd|
+Z74 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/counter_trigger.vhd|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 15 counter_trigger 0 22 Cgi3lo1fGMj`6075WV0_m3
+!i122 14
+l46
+L34 81
+V4c>O8KSKfVz1mc1lifD?k3
+!s100 8><Y?SR3YTkU<DKf>=3QB0
+R7
+31
+R71
+!i10b 1
+R72
+R73
+R74
+!i113 1
+R12
+R13
+Ed_reg
+R14
+R2
+R3
+R4
+!i122 13
+R0
+Z75 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/d_reg.vhd
+Z76 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/d_reg.vhd
+l0
+L6 1
+V7V0DN1CnC0CJ?H=<V4EdJ2
+!s100 Poj[OPe;K>fkeiY<IgW9c0
+R7
+31
+R71
+!i10b 1
+R72
+Z77 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/d_reg.vhd|
+Z78 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/d_reg.vhd|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 5 d_reg 0 22 7V0DN1CnC0CJ?H=<V4EdJ2
+!i122 13
+l23
+L19 19
+VfnBaf?1FUTRDkblCKMBHF3
+!s100 EPS_0BMN<55l6mTBba5eH1
+R7
+31
+R71
+!i10b 1
+R72
+R77
+R78
+!i113 1
+R12
+R13
+Edisc_control
+Z79 w1749730336
+R21
+R2
+R3
+R4
+!i122 28
+R0
+Z80 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_control.vhd
+Z81 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_control.vhd
+l0
+L7 1
+V=FACK:WoTXO3Rm`hh3bDj3
+!s100 ^YS<Y6IG=Va?z>FYoM[l51
+R7
+31
+R64
+!i10b 1
+R65
+Z82 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_control.vhd|
+Z83 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_control.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R2
+R3
+R4
+DEx4 work 12 disc_control 0 22 =FACK:WoTXO3Rm`hh3bDj3
+!i122 28
+l32
+L28 196
+VZDA2`GVOXnlobn;ZVeIE23
+!s100 hzVaGh[f4Ehk7fBoOSDN:1
+R7
+31
+R64
+!i10b 1
+R65
+R82
+R83
+!i113 1
+R12
+R13
+Edisc_datapath
+Z84 w1749729985
+R21
+R3
+R4
+!i122 27
+R0
+Z85 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_datapath.vhd
+Z86 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_datapath.vhd
+l0
+L5 1
+V94;3hFAk1DJoi7fT=@]NO2
+!s100 Ti2l^FJEWU<`:@>O6NG>@1
+R7
+31
+Z87 !s110 1749745808
+!i10b 1
+Z88 !s108 1749745808.000000
+Z89 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_datapath.vhd|
+Z90 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disc_datapath.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 13 disc_datapath 0 22 94;3hFAk1DJoi7fT=@]NO2
+!i122 27
+l111
+L32 163
+VUbSHF1H_Jmb7Ae9g9f<NT1
+!s100 a1=mHYh3CekU^Cgdb1loW2
+R7
+31
+R87
+!i10b 1
+R88
+R89
+R90
+!i113 1
+R12
+R13
+Edisciple_circuit
+R14
+R21
+R2
+R3
+R4
+!i122 26
+R0
+Z91 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disciple_circuit.vhd
+Z92 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/disciple_circuit.vhd
+l0
+L8 1
+VHJzV>kPn;^BUgVib_>@RA1
+!s100 BTSXX;?S_lETIK?hYnbT32
+R7
+31
+R87
+!i10b 1
+R88
+Z93 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disciple_circuit.vhd|
+Z94 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/disciple_circuit.vhd|
+!i113 1
+R12
+R13
+Astructure
+R21
+R2
+R3
+R4
+DEx4 work 16 disciple_circuit 0 22 HJzV>kPn;^BUgVib_>@RA1
+!i122 26
+l91
+L30 109
+VU=6YcKXmC2U6aHfCGccUZ0
+!s100 a1aMggka`9o674l0@ncPe2
+R7
+31
+R87
+!i10b 1
+R88
+R93
+R94
+!i113 1
+R12
+R13
+Efsm_guru
+R14
+R21
+R22
+R23
+R3
+R4
+!i122 25
+R0
+Z95 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_guru.vhd
+Z96 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_guru.vhd
+l0
+R70
+V[Wd^o1d_??noDVe7nY[:H3
+!s100 CkW`__0mASEQ77o40n19k1
+R7
+31
+R87
+!i10b 1
+Z97 !s108 1749745807.000000
+Z98 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_guru.vhd|
+Z99 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_guru.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R22
+R23
+R3
+R4
+DEx4 work 8 fsm_guru 0 22 [Wd^o1d_??noDVe7nY[:H3
+!i122 25
+l45
+L35 210
+V2JZA4HBg>0XGgLo[I2Ded0
+!s100 6_>42Vd;Pel]3L0j_SSSf1
+R7
+31
+R87
+!i10b 1
+R97
+R98
+R99
+!i113 1
+R12
+R13
+Efsm_init
+Z100 w1749689005
+R21
+R22
+R23
+R3
+R4
+!i122 24
+R0
+Z101 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_init.vhd
+Z102 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_init.vhd
+l0
+R70
+V>LLRS^]XU?oEhn;mIBekM0
+!s100 1CkAmOQo[^HOmfgX^G>Z`0
+R7
+31
+Z103 !s110 1749745807
+!i10b 1
+R97
+Z104 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_init.vhd|
+Z105 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_init.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R22
+R23
+R3
+R4
+DEx4 work 8 fsm_init 0 22 >LLRS^]XU?oEhn;mIBekM0
+!i122 24
+l41
+L32 103
+V>;z8Bi=nCOZG2W@HoW3gS0
+!s100 ZiLZoObCK?;kjE:G^]MM42
+R7
+31
+R103
+!i10b 1
+R97
+R104
+R105
+!i113 1
+R12
+R13
+Efsm_main
+R100
+R21
+R22
+R23
+R3
+R4
+!i122 23
+R0
+Z106 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_main.vhd
+Z107 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_main.vhd
+l0
+R70
+V^To3PF`?UA97PLO4c=TXU0
+!s100 :KzEOfk78E3EE7TV;c1H=1
+R7
+31
+R103
+!i10b 1
+R97
+Z108 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_main.vhd|
+Z109 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/fsm_main.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R22
+R23
+R3
+R4
+DEx4 work 8 fsm_main 0 22 ^To3PF`?UA97PLO4c=TXU0
+!i122 23
+l50
+L40 125
+VkU]?]IH2ejWLIHZOfmgjd3
+!s100 1bg@og=O<IT2<<cWan2:n2
+R7
+31
+R103
+!i10b 1
+R97
+R108
+R109
+!i113 1
+R12
+R13
+Efull_adder_1
+R100
+R3
+R4
+!i122 12
+R0
+Z110 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/full_adder.vhd
+Z111 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/full_adder.vhd
+l0
+L4 1
+Vfzj^zKCALBT`?T?bDCL]T1
+!s100 U7E7o[EM5h^><nHQIozZa0
+R7
+31
+Z112 !s110 1749745802
+!i10b 1
+Z113 !s108 1749745802.000000
+Z114 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/full_adder.vhd|
+Z115 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/full_adder.vhd|
+!i113 1
+R12
+R13
+Adataflow
+R3
+R4
+DEx4 work 12 full_adder_1 0 22 fzj^zKCALBT`?T?bDCL]T1
+!i122 12
+l19
+L15 14
+V;5D4`L6Di=[0`IFKUPW<Q1
+!s100 XOml`[VzmK4MELTgB=>C]0
+R7
+31
+R112
+!i10b 1
+R113
+R114
+R115
+!i113 1
+R12
+R13
+Egalois_2bits
+R100
+R2
+R23
+R22
+R3
+R4
+!i122 11
+R0
+Z116 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/galois_2bits.vhd
+Z117 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/galois_2bits.vhd
+l0
+L8 1
+Vg6DcLlaf27gY8eSVVHGUL3
+!s100 U[H;G[CFNl<3S_`Z3k`1_0
+R7
+31
+R112
+!i10b 1
+R113
+Z118 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/galois_2bits.vhd|
+Z119 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/galois_2bits.vhd|
+!i113 1
+R12
+R13
+Aarch
+R2
+R23
+R22
+R3
+R4
+DEx4 work 12 galois_2bits 0 22 g6DcLlaf27gY8eSVVHGUL3
+!i122 11
+l70
+L24 105
+VHPjM7cS[z0R@lShXJX_Q42
+!s100 [0]V6::GAnl?hi5@10X:m1
+R7
+31
+R112
+!i10b 1
+R113
+R118
+R119
+!i113 1
+R12
+R13
+Eholder
+R100
+R3
+R4
+!i122 10
+R0
+Z120 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/holder.vhd
+Z121 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/holder.vhd
+l0
+L4 1
+VH5@:3@gj`P0zd73N<@0O90
+!s100 TT2EPP`mWY7=YK?AILg4E2
+R7
+31
+R112
+!i10b 1
+R113
+Z122 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/holder.vhd|
+Z123 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/holder.vhd|
+!i113 1
+R12
+R13
+Afsm_arch
+R3
+R4
+DEx4 work 6 holder 0 22 H5@:3@gj`P0zd73N<@0O90
+!i122 10
+l18
+L11 83
+VCGJMk8bUJ4D<X`lgB0G2:3
+!s100 O7<G[DU@mFnh1kNDG?kh>3
+R7
+31
+R112
+!i10b 1
+R113
+R122
+R123
+!i113 1
+R12
+R13
+Elfsr
+Z124 w1749692860
+R2
+R3
+R4
+!i122 9
+R0
+Z125 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/lfsr.vhd
+Z126 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/lfsr.vhd
+l0
+L5 1
+V=]1>1I[a]cCkYeU@[;U_^2
+!s100 Ak<8eKDzlAgS[W^QLjXNl0
+R7
+31
+Z127 !s110 1749745801
+!i10b 1
+Z128 !s108 1749745801.000000
+Z129 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/lfsr.vhd|
+Z130 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/lfsr.vhd|
+!i113 1
+R12
+R13
+Abehavioral
+R2
+R3
+R4
+DEx4 work 4 lfsr 0 22 =]1>1I[a]cCkYeU@[;U_^2
+!i122 9
+l44
+L13 60
+VC5lo^8RYE;ZbdJkjC20mZ0
+!s100 ;[RQ02?>4PDDLzjBNT_d41
+R7
+31
+R127
+!i10b 1
+R128
+R129
+R130
+!i113 1
+R12
+R13
+Emap_monitor
+R1
+R3
+R4
+!i122 37
+R0
+Z131 8C:/Users/lucas/Desktop/PICLES/Final/Final/tb/map_monitor.vhd
+Z132 FC:/Users/lucas/Desktop/PICLES/Final/Final/tb/map_monitor.vhd
+l0
+L5 1
+VRPYV2<AKiU^aNk]>dJFV23
+!s100 A@7iH`Sf2bE6M3kmP^L^O1
+R7
+31
+R26
+!i10b 1
+R27
+Z133 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/tb/map_monitor.vhd|
+Z134 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/tb/map_monitor.vhd|
+!i113 1
+R12
+R13
+Aarch
+R3
+R4
+DEx4 work 11 map_monitor 0 22 RPYV2<AKiU^aNk]>dJFV23
+!i122 37
+l65
+L23 153
+VbDEO67`5I71bEHG:Hm[YP3
+!s100 ?IYPCinmnQ3c5T^gnd7kE0
+R7
+31
+R26
+!i10b 1
+R27
+R133
+R134
+!i113 1
+R12
+R13
+Emem_2port
+R100
+R3
+R4
+!i122 8
+R0
+Z135 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/mem_2port.vhd
+Z136 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/mem_2port.vhd
+l0
+L42 1
+VW@`m]fbkE?[8NizTh1hUD0
+!s100 8T:mK8:B2bd2KoSdJEhf?2
+R7
+31
+R127
+!i10b 1
+R128
+Z137 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/mem_2port.vhd|
+Z138 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/mem_2port.vhd|
+!i113 1
+R12
+R13
+Asyn
+R3
+R4
+DEx4 work 9 mem_2port 0 22 W@`m]fbkE?[8NizTh1hUD0
+!i122 8
+l105
+L58 93
+VQ<@_Kb<_JF8eOYS00>H9E1
+!s100 hO?R=FMimJm4RPk][>gT01
+R7
+31
+R127
+!i10b 1
+R128
+R137
+R138
+!i113 1
+R12
+R13
+Enum_gen
+R100
+R2
+R3
+R4
+R21
+!i122 22
+R0
+Z139 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen.vhd
+Z140 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen.vhd
+l0
+L7 1
+V0UN56^B5L3gV8F^JgcSk;3
+!s100 `db3`16?LLP_^UM6Ahb6T3
+R7
+31
+R103
+!i10b 1
+Z141 !s108 1749745806.000000
+Z142 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen.vhd|
+Z143 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen.vhd|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+R21
+DEx4 work 7 num_gen 0 22 0UN56^B5L3gV8F^JgcSk;3
+!i122 22
+l52
+L25 51
+VUEUVh=S4`dJ?6=UR6]eLK3
+!s100 0624BFLR7WE`Lj5:`1ULd1
+R7
+31
+R103
+!i10b 1
+R141
+R142
+R143
+!i113 1
+R12
+R13
+Enum_gen_disc
+R100
+R21
+R2
+R3
+R4
+!i122 21
+R0
+Z144 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen_disc.vhd
+Z145 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen_disc.vhd
+l0
+L7 1
+VP=DPOWAYZoh8GI[DPb5W43
+!s100 ]VW7Bd3nOOg5nBAG4]YB73
+R7
+31
+Z146 !s110 1749745806
+!i10b 1
+R141
+Z147 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen_disc.vhd|
+Z148 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/num_gen_disc.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R2
+R3
+R4
+DEx4 work 12 num_gen_disc 0 22 P=DPOWAYZoh8GI[DPb5W43
+!i122 21
+l43
+L22 42
+V97Z]@^?Jh27_8=<TnmSzF1
+!s100 EH[`e;KQXD2onI`^=4kSN0
+R7
+31
+R146
+!i10b 1
+R141
+R147
+R148
+!i113 1
+R12
+R13
+Eor_2
+R100
+R3
+R4
+!i122 7
+R0
+Z149 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/or2.vhd
+Z150 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/or2.vhd
+l0
+L4 1
+VPonZWB4S017P2[Gh60oDI0
+!s100 7I@QW:Y56oEnl[Q3Ve]b?3
+R7
+31
+R127
+!i10b 1
+Z151 !s108 1749745800.000000
+Z152 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/or2.vhd|
+Z153 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/or2.vhd|
+!i113 1
+R12
+R13
+Adataflow
+R3
+R4
+DEx4 work 4 or_2 0 22 PonZWB4S017P2[Gh60oDI0
+!i122 7
+l12
+Z154 L10 5
+VE0UI5Z45n;?kI:<DNOo:43
+!s100 5Q4_1niMk_2]aRdQBLD?21
+R7
+31
+R127
+!i10b 1
+R151
+R152
+R153
+!i113 1
+R12
+R13
+Eorw
+R100
+R3
+R4
+!i122 6
+R0
+Z155 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/orw.vhd
+Z156 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/orw.vhd
+l0
+L5 1
+Vn[Z0FPMlK2NB;;nL5FDDa2
+!s100 ^1]`PBof9:hR_R@eFd>7O1
+R7
+31
+Z157 !s110 1749745800
+!i10b 1
+R151
+Z158 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/orw.vhd|
+Z159 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/orw.vhd|
+!i113 1
+R12
+R13
+Adataflow
+R3
+R4
+DEx4 work 3 orw 0 22 n[Z0FPMlK2NB;;nL5FDDa2
+!i122 6
+l13
+L11 5
+V_ecU7U5^L0;z7DTScSQg51
+!s100 m;0iiNbMWfLMH6CUJ[2[60
+R7
+31
+R157
+!i10b 1
+R151
+R158
+R159
+!i113 1
+R12
+R13
+Erand_num
+R100
+R2
+R3
+R4
+R21
+!i122 20
+R0
+Z160 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num.vhd
+Z161 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num.vhd
+l0
+L7 1
+VaX7g:hU3M<OX5AgYfaMdY3
+!s100 hG6eOU]WmXbg^<:z4MjX>1
+R7
+31
+R146
+!i10b 1
+R141
+Z162 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num.vhd|
+Z163 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num.vhd|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+R21
+DEx4 work 8 rand_num 0 22 aX7g:hU3M<OX5AgYfaMdY3
+!i122 20
+l47
+L23 40
+V_cUJPjQ1zIUk7d69EZ;Oa3
+!s100 d6To>dS7Oj:A3@:n]_BB50
+R7
+31
+R146
+!i10b 1
+R141
+R162
+R163
+!i113 1
+R12
+R13
+Erand_num_disc
+R100
+R2
+R3
+R4
+!i122 5
+R0
+Z164 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num_disc.vhd
+Z165 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num_disc.vhd
+l0
+L5 1
+VM7Obnba^P33:BGGJQzDiM1
+!s100 PN<TF^R`E@=XMBnFFfiPP3
+R7
+31
+R157
+!i10b 1
+R151
+Z166 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num_disc.vhd|
+Z167 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rand_num_disc.vhd|
+!i113 1
+R12
+R13
+Astructural
+R2
+R3
+R4
+DEx4 work 13 rand_num_disc 0 22 M7Obnba^P33:BGGJQzDiM1
+!i122 5
+l31
+L17 31
+VSLO[Q:T9[f8?32Nf?knaR0
+!s100 3[>OKWchcTb5ZFCaMgF401
+R7
+31
+R157
+!i10b 1
+R151
+R166
+R167
+!i113 1
+R12
+R13
+Erc_adder
+R100
+R3
+R4
+!i122 4
+R0
+Z168 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rc_adder.vhd
+Z169 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/rc_adder.vhd
+l0
+L4 1
+V31D@D7D`<c<?3JaCRPEVK3
+!s100 dh9P[e_Qjd:K:FFd_iH9E3
+R7
+31
+Z170 !s110 1749745799
+!i10b 1
+Z171 !s108 1749745799.000000
+Z172 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rc_adder.vhd|
+Z173 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/rc_adder.vhd|
+!i113 1
+R12
+R13
+Astructural
+R3
+R4
+DEx4 work 8 rc_adder 0 22 31D@D7D`<c<?3JaCRPEVK3
+!i122 4
+l36
+L20 29
+VzDBNgRH[az`O:Oi9o7dXI2
+!s100 @6fOecCmge@=dD;]2FdHM1
+R7
+31
+R170
+!i10b 1
+R171
+R172
+R173
+!i113 1
+R12
+R13
+Ereferee
+R100
+R3
+R4
+!i122 3
+R0
+Z174 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/referee.vhd
+Z175 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/referee.vhd
+l0
+L4 1
+V>ha7>L445oJnBF==_k^cS2
+!s100 `oza8;8CJSF:W;>Wo<mF`1
+R7
+31
+R170
+!i10b 1
+R171
+Z176 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/referee.vhd|
+Z177 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/referee.vhd|
+!i113 1
+R12
+R13
+Afsm_arch
+R3
+R4
+DEx4 work 7 referee 0 22 >ha7>L445oJnBF==_k^cS2
+!i122 3
+l30
+L14 364
+V2;0mWXgadPY@37GUnGzgH1
+!s100 WSlUVdYhDiIWc:XE0lZa]3
+R7
+31
+R170
+!i10b 1
+R171
+R176
+R177
+!i113 1
+R12
+R13
+Ereg
+R100
+R2
+R3
+R4
+!i122 2
+R0
+Z178 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg.vhd
+Z179 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg.vhd
+l0
+L6 1
+VO[C1MnA_1Fln4__EF>5903
+!s100 HEURK=l33WVUNHFg;8hR:0
+R7
+31
+Z180 !s110 1749745798
+!i10b 1
+Z181 !s108 1749745798.000000
+Z182 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg.vhd|
+Z183 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg.vhd|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+DEx4 work 3 reg 0 22 O[C1MnA_1Fln4__EF>5903
+!i122 2
+l26
+L22 21
+VYiI]l6[akhWXokG>:WUf10
+!s100 C<ognD=aZnAYag]TBj[R:1
+R7
+31
+R180
+!i10b 1
+R181
+R182
+R183
+!i113 1
+R12
+R13
+Ereg_bank
+R100
+R21
+R3
+R4
+!i122 19
+R0
+Z184 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank.vhd
+Z185 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank.vhd
+l0
+L6 1
+VMTdNh<HfZC`2`MUz;T1l;2
+!s100 CI]L=XA>oHk6EoE:bAiB=3
+R7
+31
+R146
+!i10b 1
+Z186 !s108 1749745805.000000
+Z187 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank.vhd|
+Z188 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 8 reg_bank 0 22 MTdNh<HfZC`2`MUz;T1l;2
+!i122 19
+l63
+L28 105
+V:SF[iQe_?JPcX4QK7NEnN0
+!s100 :NmBGmBfF8g:IbcMCLbRd0
+R7
+31
+R146
+!i10b 1
+R186
+R187
+R188
+!i113 1
+R12
+R13
+Ereg_bank_disc
+R100
+R21
+R3
+R4
+!i122 18
+R0
+Z189 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank_disc.vhd
+Z190 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank_disc.vhd
+l0
+L6 1
+VN9;N8:=OShPjW2F;S]l2?2
+!s100 ?T2A7zgA[2YX>7CE;a6B30
+R7
+31
+Z191 !s110 1749745805
+!i10b 1
+R186
+Z192 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank_disc.vhd|
+Z193 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/reg_bank_disc.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R3
+R4
+DEx4 work 13 reg_bank_disc 0 22 N9;N8:=OShPjW2F;S]l2?2
+!i122 18
+l50
+L27 62
+V:EC:<FCK;@fSzde?`MBQa3
+!s100 V5F5o_Zb4iC`lh;I96BZ@1
+R7
+31
+R191
+!i10b 1
+R186
+R192
+R193
+!i113 1
+R12
+R13
+Estep_counter
+R1
+R21
+R2
+R3
+R4
+!i122 17
+R0
+Z194 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/step_counter.vhd
+Z195 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/step_counter.vhd
+l0
+L6 1
+Ve@NY?RH_QLROe;8`ZFmd51
+!s100 S@KI]G0oz8WZ0akdlKl`d0
+R7
+31
+R191
+!i10b 1
+R18
+Z196 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/step_counter.vhd|
+Z197 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/step_counter.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R2
+R3
+R4
+DEx4 work 12 step_counter 0 22 e@NY?RH_QLROe;8`ZFmd51
+!i122 17
+l37
+L25 73
+Vdc>OiH<0D?3c1:Mi^DHH@1
+!s100 KE]f8BiV;kF`RMD7VkeZN2
+R7
+31
+R191
+!i10b 1
+R18
+R196
+R197
+!i113 1
+R12
+R13
+Estimuli_wisdom
+Z198 w1749731757
+R21
+R2
+R3
+R4
+!i122 40
+R0
+Z199 8C:/Users/lucas/Desktop/PICLES/Final/Final/tb/stimuli_wisdom.vhd
+Z200 FC:/Users/lucas/Desktop/PICLES/Final/Final/tb/stimuli_wisdom.vhd
+l0
+L7 1
+V[WQG4?2hQVC=ZSMkKzf?f2
+!s100 `N7inlOh7=kIIBeR?EY5n3
+R7
+31
+R8
+!i10b 1
+R9
+Z201 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/tb/stimuli_wisdom.vhd|
+Z202 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/tb/stimuli_wisdom.vhd|
+!i113 1
+R12
+R13
+Atest
+R21
+R2
+R3
+R4
+DEx4 work 14 stimuli_wisdom 0 22 [WQG4?2hQVC=ZSMkKzf?f2
+!i122 40
+l48
+L25 112
+VG7h<hh:_gUJhh=Y4e]M`D3
+!s100 =Tg;SUWkE8hn@HkFlo:mE3
+R7
+31
+R8
+!i10b 1
+R9
+R201
+R202
+!i113 1
+R12
+R13
+Etb_wisdom
+R1
+R21
+R2
+R3
+R4
+!i122 41
+R0
+Z203 8C:/Users/lucas/Desktop/PICLES/Final/Final/tb/tb_wisdom.vhd
+Z204 FC:/Users/lucas/Desktop/PICLES/Final/Final/tb/tb_wisdom.vhd
+l0
+L6 1
+V:_>69aJ0Ra:>lUWi`1=mz2
+!s100 >RN9YgcWk<MQ?<SVm_CYV1
+R7
+31
+Z205 !s110 1749745814
+!i10b 1
+Z206 !s108 1749745814.000000
+Z207 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/tb/tb_wisdom.vhd|
+!s107 C:/Users/lucas/Desktop/PICLES/Final/Final/tb/tb_wisdom.vhd|
+!i113 1
+R12
+R13
+Atest
+R21
+R2
+R3
+R4
+DEx4 work 9 tb_wisdom 0 22 :_>69aJ0Ra:>lUWi`1=mz2
+!i122 41
+l71
+L12 100
+V9VmmjgKRH:HN9el@F6co:3
+!s100 NXcmfl2OPT8D^Can0m6ML3
+R7
+31
+R205
+!i10b 1
+R206
+R207
+Z208 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/tb/tb_wisdom.vhd|
+!i113 1
+R12
+R13
+Ewisdom_circuit
+R1
+R21
+R2
+R3
+R4
+!i122 16
+R0
+Z209 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_circuit.vhd
+Z210 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_circuit.vhd
+l0
+L6 1
+VT:?OY?4iAULagdc0=ndA<1
+!s100 ^W4n@e;9Rk5JR6QMP^WnH1
+R7
+31
+R17
+!i10b 1
+R18
+Z211 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_circuit.vhd|
+Z212 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_circuit.vhd|
+!i113 1
+R12
+R13
+Aarch
+R21
+R2
+R3
+R4
+DEx4 work 14 wisdom_circuit 0 22 T:?OY?4iAULagdc0=ndA<1
+!i122 16
+l96
+L27 125
+V5Xm:_nkhAh`o<=liC?k[71
+!s100 anGP6QKTFLn^IJR2cZLGO0
+R7
+31
+R17
+!i10b 1
+R18
+R211
+R212
+!i113 1
+R12
+R13
+Pwisdom_package
+R3
+R4
+!i122 1
+R1
+R0
+8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_package.vhd
+FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_package.vhd
+l0
+L4 1
+V3Hef<B3nadS1Vf>JOnLD81
+!s100 WLdzm;KEABcO_SQb1@Bbc3
+R7
+31
+R180
+!i10b 1
+R181
+!s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_package.vhd|
+!s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/wisdom_package.vhd|
+!i113 1
+R12
+R13
+Exor2
+R1
+R3
+R4
+!i122 0
+R0
+Z213 8C:/Users/lucas/Desktop/PICLES/Final/Final/proj/xor2.vhd
+Z214 FC:/Users/lucas/Desktop/PICLES/Final/Final/proj/xor2.vhd
+l0
+L4 1
+V1BK4Tj^N4JEG?YZ?eiC>l0
+!s100 Qbf=jin8XYd7]0V_`F]`h0
+R7
+31
+R180
+!i10b 1
+R181
+Z215 !s90 -reportprogress|300|-93|-work|work|C:/Users/lucas/Desktop/PICLES/Final/Final/proj/xor2.vhd|
+Z216 !s107 C:/Users/lucas/Desktop/PICLES/Final/Final/proj/xor2.vhd|
+!i113 1
+R12
+R13
+Adataflow
+R3
+R4
+DEx4 work 4 xor2 0 22 1BK4Tj^N4JEG?YZ?eiC>l0
+!i122 0
+l12
+R154
+VjK<_5iaHMUR_^9;RJ1Z;I2
+!s100 h1ENI[zddWB0::GBXd3772
+R7
+31
+R180
+!i10b 1
+R181
+R215
+R216
+!i113 1
+R12
+R13
